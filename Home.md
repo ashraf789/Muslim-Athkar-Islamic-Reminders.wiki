@@ -60,8 +60,8 @@ Android XML(extensible Markup Language)
 
 **Framework**
 
-Slim 3 (PHP) 
-MVP(Model view presenter)
+* Slim 3 (PHP) 
+* MVP(Model view presenter)
 
 **Database**
 
